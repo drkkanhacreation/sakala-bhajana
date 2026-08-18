@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="or">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>ସକାଳର ଧୂପ | Sakala Ra Dhupa - Nostalgic Sunday Morning Jagannath Bhajans</title>
+  <meta name="description" content="A nostalgic 1990s Odisha home puja room morning experience playing classic Lord Jagannath devotionals from a vintage cassette deck." />
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=VT323&family=Barlow+Condensed:wght@400;500;600;700&family=Noto+Sans+Oriya:wght@400;700&family=Courier+Prime&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=1.0.3" />
+</head>
+<body>
+
+  <!-- ============ PUJA ROOM BACKGROUND SCENE ============ -->
+  <div class="puja-room-bg" aria-hidden="true">
+    <div class="vignette"></div>
+    <div class="dust-particles"></div>
+  </div>
+
+  <div class="page-shell">
+    
+    <!-- Floating Top Navigation Bar (Centered) -->
+    <div class="top-nav-bar">
+      <div class="top-nav-pill">
+        <button class="nav-btn btn--playlist" id="nav-playlist" title="Toggle Cassette Drawer">
+          <span class="nav-icon">Ⲷ</span> <span class="nav-btn-text">PLAYLIST</span>
+        </button>
+        <button class="nav-btn btn--ambience" id="nav-ambience" title="Toggle Ambient ASMR">
+          <span class="nav-icon">🌸</span> <span class="nav-btn-text">MORNING ASMR OFF</span>
+        </button>
+        <button class="nav-btn btn--rain" id="nav-rain" title="Toggle Rain Sound">
+          <span class="nav-icon">🌧</span> <span class="nav-btn-text">RAIN OFF</span>
+        </button>
+        <button class="nav-btn btn--fx nav-btn--active" id="nav-fx" title="Toggle Analog FX Hiss">
+          <span class="nav-icon"><svg class="nav-icon-svg" viewBox="0 0 24 24" width="16" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block; vertical-align:middle; margin-right:2px;"><circle cx="12" cy="12" r="2.2" fill="currentColor" stroke="none" /><path d="M 8.8 8.8 A 4.5 4.5 0 0 0 8.8 15.2" /><path d="M 15.2 8.8 A 4.5 4.5 0 0 1 15.2 15.2" /><path d="M 6.3 6.3 A 8 8 0 0 0 6.3 17.7" /><path d="M 17.7 6.3 A 8 8 0 0 1 17.7 17.7" /><path d="M 3.8 3.8 A 11.5 11.5 0 0 0 3.8 20.2" /><path d="M 20.2 3.8 A 11.5 11.5 0 0 1 20.2 20.2" /></svg></span> <span class="nav-btn-text">FX ON</span>
+        </button>
+        <button class="nav-btn btn--fullscreen" id="nav-fullscreen" title="Toggle Fullscreen">
+          <span class="nav-icon">⛶</span> <span class="nav-btn-text">FULLSCREEN</span>
+        </button>
+        <button class="nav-btn btn--keyboard" id="nav-keyboard" title="Keyboard Shortcuts">
+          <span class="nav-icon">⌨</span>
+        </button>
+        <button class="nav-btn btn--about" id="nav-about" title="About / Help">
+          <span class="nav-icon">ⓘ</span> <span class="nav-btn-text">ABOUT</span>
+        </button>
+      </div>
+    </div>
+    
+    <!-- Top-left title and tags -->
+    <header class="site-header">
+      <div class="header-brand-group">
+        <h1 class="font-oriya main-title-text">ସକାଳର ଧୂପ</h1>
+        <span class="sub-title-text">SAKALA RA DHUPA</span>
+        <p class="tagline-text">A Sunday morning in Odisha, sometime in the 90s.</p>
+      </div>
+    </header>
+
+    <!-- ============ THE MAIN STAGE ============ -->
+      
+      <!-- Media Row: TV & Clock side-by-side wrapper -->
+      <div class="tv-clock-row">
+        <!-- Retro Television Video Monitor -->
+        <div class="retro-tv-monitor tv--off" id="retro-tv-container">
+          <div class="tv-cabinet">
+            <div class="tv-screen-glass">
+              <div id="yt-player"></div>
+              <div class="crt-overlay"></div>
+            </div>
+            <div class="tv-controls">
+              <button class="tv-power-btn" id="btn-tv-power" title="TV Screen Power On/Off" aria-label="TV Power">
+                <span class="tv-power-icon">⏻</span>
+              </button>
+              <div class="tv-dial" title="TV Channel Dial"></div>
+              <div class="tv-indicator-led" id="tv-led" title="TV Power Indicator"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Clock Container wrapping both Wall Clock & Digital Date/Time -->
+        <div class="wall-clock-container" id="wall-clock-container">
+          <!-- Realistic working analog wall clock hanging on the wall -->
+          <div class="wall-clock" id="wall-clock" title="System Time / ସମୟ">
+            <svg class="clock-svg" viewBox="0 0 200 200">
+              <defs>
+                <!-- Torus shape wood frame gradient -->
+                <linearGradient id="wood-frame-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#6e3f26" />
+                  <stop offset="30%" stop-color="#4a2512" />
+                  <stop offset="70%" stop-color="#2d150a" />
+                  <stop offset="100%" stop-color="#140803" />
+                </linearGradient>
+                <!-- Vertical Light Wood Grain Gradient for Face -->
+                <linearGradient id="face-wood-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#dfc095" />
+                  <stop offset="10%" stop-color="#ead4b3" />
+                  <stop offset="18%" stop-color="#dfc095" />
+                  <stop offset="20%" stop-color="#d4b283" />
+                  <stop offset="22%" stop-color="#dfc095" />
+                  <stop offset="35%" stop-color="#ead4b3" />
+                  <stop offset="48%" stop-color="#dfc095" />
+                  <stop offset="52%" stop-color="#d1ad7e" />
+                  <stop offset="56%" stop-color="#dfc095" />
+                  <stop offset="68%" stop-color="#ead4b3" />
+                  <stop offset="78%" stop-color="#dfc095" />
+                  <stop offset="81%" stop-color="#d9b88a" />
+                  <stop offset="85%" stop-color="#dfc095" />
+                  <stop offset="95%" stop-color="#ead4b3" />
+                  <stop offset="100%" stop-color="#dfc095" />
+                </linearGradient>
+                <!-- Radial Shadow overlay for 3D depth -->
+                <radialGradient id="face-shadow-grad" cx="50%" cy="50%" r="50%">
+                  <stop offset="82%" stop-color="transparent" stop-opacity="0" />
+                  <stop offset="100%" stop-color="#5c4125" stop-opacity="0.45" />
+                </radialGradient>
+              </defs>
+
+              <!-- Outer Wood Frame Shadow and Rim -->
+              <circle cx="100" cy="100" r="96" fill="url(#wood-frame-grad)" stroke="#1a0a04" stroke-width="2" />
+              <circle cx="100" cy="100" r="91" fill="none" stroke="#7a4b31" stroke-width="1.5" opacity="0.4" />
+              <circle cx="100" cy="100" r="83" fill="#241006" />
+
+              <!-- Clock Face (Light Wood Grain and Inner Shadow Overlay) -->
+              <circle cx="100" cy="100" r="80" fill="url(#face-wood-grad)" stroke="#222" stroke-width="0.5" />
+              <circle cx="100" cy="100" r="80" fill="url(#face-shadow-grad)" />
+
+              <!-- Minute & Hour Ticks Group (Generated dynamically in JS) -->
+              <g id="clock-ticks" stroke-linecap="round"></g>
+
+              <!-- Red Hour Squares -->
+              <g id="red-markers">
+                <rect x="98" y="24" width="4" height="4" fill="#d32f2f" />
+                <rect x="98" y="24" width="4" height="4" fill="#d32f2f" transform="rotate(30 100 100)" />
+                <rect x="98" y="24" width="4" height="4" fill="#d32f2f" transform="rotate(60 100 100)" />
+                <rect x="98" y="24" width="4" height="4" fill="#d32f2f" transform="rotate(90 100 100)" />
+                <rect x="98" y="24" width="4" height="4" fill="#d32f2f" transform="rotate(120 100 100)" />
+                <rect x="98" y="24" width="4" height="4" fill="#d32f2f" transform="rotate(150 100 100)" />
+                <rect x="98" y="24" width="4" height="4" fill="#d32f2f" transform="rotate(180 100 100)" />
+                <rect x="98" y="24" width="4" height="4" fill="#d32f2f" transform="rotate(210 100 100)" />
+                <rect x="98" y="24" width="4" height="4" fill="#d32f2f" transform="rotate(240 100 100)" />
+                <rect x="98" y="24" width="4" height="4" fill="#d32f2f" transform="rotate(270 100 100)" />
+                <rect x="98" y="24" width="4" height="4" fill="#d32f2f" transform="rotate(300 100 100)" />
+                <rect x="98" y="24" width="4" height="4" fill="#d32f2f" transform="rotate(330 100 100)" />
+              </g>
+
+              <!-- Brand Text Logos -->
+              <text x="100" y="66" font-family="'Georgia', serif" font-weight="bold" font-size="10" fill="#2d2620" text-anchor="middle" letter-spacing="0.5">Safal</text>
+              <!-- Little checkmark tick over 'a' in Safal -->
+              <path d="M94.5 59.5 L95.5 61 L98.5 57" fill="none" stroke="#2d2620" stroke-width="1" stroke-linecap="round" />
+              <text x="100" y="142" font-family="var(--font-retro)" font-size="6.5" font-weight="bold" fill="#b71c1c" text-anchor="middle" letter-spacing="0.8">ORIYA</text>
+
+              <!-- Odia Numbers around the face -->
+              <g text-anchor="middle" dominant-baseline="central" font-size="17" font-family="'Noto Sans Oriya', 'Georgia', 'Times New Roman', serif" font-weight="900" fill="#18130e">
+                <text x="100" y="44">୧୨</text>
+                <text x="129.5" y="52">୧</text>
+                <text x="150" y="73.5">୨</text>
+                <text x="157.5" y="100.5">୩</text>
+                <text x="150" y="128">୪</text>
+                <text x="129.5" y="149.5">୫</text>
+                <text x="100" y="157">୬</text>
+                <text x="70.5" y="149.5">୭</text>
+                <text x="50" y="128">୮</text>
+                <text x="42.5" y="100.5">୯</text>
+                <text x="50" y="73.5">୧୦</text>
+                <text x="70.5" y="52">୧୧</text>
+              </g>
+
+              <!-- Hands (Rotated dynamically via JS) -->
+              <!-- Hour Hand (Classic ornate spade needle) -->
+              <g id="clock-hour-hand">
+                <path d="M100 108 L98.2 100 L98.2 73 C98.2 73 95.5 71 95.5 67 C95.5 63 100 57 100 57 C100 57 104.5 63 104.5 67 C104.5 71 101.8 73 101.8 73 L101.8 100 L100 108 Z" fill="#151210" />
+                <line x1="100" y1="57" x2="100" y2="47" stroke="#151210" stroke-width="1.8" stroke-linecap="round" />
+              </g>
+
+              <!-- Minute Hand (Spade tapered needle) -->
+              <g id="clock-min-hand">
+                <path d="M100 108 L98.6 100 L98.6 43 C98.6 43 97.6 41 97.6 37 C97.6 33 100 27 100 27 C100 27 102.4 33 102.4 37 C102.4 41 101.4 43 101.4 43 L101.4 100 L100 108 Z" fill="#151210" />
+                <line x1="100" y1="27" x2="100" y2="21" stroke="#151210" stroke-width="1.2" stroke-linecap="round" />
+              </g>
+
+              <!-- Second Hand (Very thin tapered needle with counterweight tail) -->
+              <g id="clock-sec-hand">
+                <line x1="100" y1="120" x2="100" y2="17" stroke="#111111" stroke-width="0.8" />
+                <circle cx="100" cy="100" r="3.2" fill="#111111" />
+              </g>
+
+              <!-- Pivot Cap (Brass screw dot in center) -->
+              <circle cx="100" cy="100" r="1.5" fill="#ffd59e" stroke="#111" stroke-width="0.5" />
+
+            </svg>
+          </div>
+
+          <!-- Digital Date & Time Display in Odia -->
+          <div class="digital-time-display" id="digital-time-display">
+            <div class="digital-date font-retro" id="digital-date-val">'୯୭ ୦୮ ୧୦ • ରବିବାର</div>
+            <div class="digital-time font-retro" id="digital-time-val">--:--:-- --</div>
+          </div>
+        </div>
+      </div>
+
+
+
+      <!-- Smoke Canvas only, rising from the printed incense sticks in the background photo -->
+      <div class="smoke-container" id="smoke-container">
+        <canvas id="smoke-canvas" width="120" height="280"></canvas>
+      </div>
+
+      <!-- ============ VINTAGE HI-FI TAPE PLAYER ============ -->
+      <div class="music-system system--off" id="music-system">
+        <div class="cabinet-frame">
+          
+          <!-- Four corner brass/gold screws -->
+          <div class="brass-screw top-left"></div>
+          <div class="brass-screw top-right"></div>
+          <div class="brass-screw bottom-left"></div>
+          <div class="brass-screw bottom-right"></div>
+
+          <!-- Player Header -->
+          <div class="player-header">
+            <div class="player-header__title">
+              <span class="status-indicator-dot" id="status-led"></span>
+              <span class="header-name"><span class="signal-waves"><svg class="nav-icon-svg" viewBox="0 0 24 24" width="16" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block; vertical-align:middle; margin-right:3px; color:#f59e0b;"><circle cx="12" cy="12" r="2.2" fill="currentColor" stroke="none" /><path d="M 8.8 8.8 A 4.5 4.5 0 0 0 8.8 15.2" /><path d="M 15.2 8.8 A 4.5 4.5 0 0 1 15.2 15.2" /><path d="M 6.3 6.3 A 8 8 0 0 0 6.3 17.7" /><path d="M 17.7 6.3 A 8 8 0 0 1 17.7 17.7" /><path d="M 3.8 3.8 A 11.5 11.5 0 0 0 3.8 20.2" /><path d="M 20.2 3.8 A 11.5 11.5 0 0 1 20.2 20.2" /></svg></span> ସକାଳର ଧୂପ • SAKALA RA DHUPA</span>
+              <span class="header-sub">1997 HI-FI STEREO TEAK RECEIVER</span>
+            </div>
+            <button class="power-toggle-btn" id="btn-power" title="Power On/Off">
+              <span class="power-icon">⏻</span> POWER
+            </button>
+          </div>
+
+          <!-- Radio Tuner Frequency Scale -->
+          <div class="tuner-dial">
+            <div class="dial-ticks">
+              <span class="dial-tick-val" data-freq="91.9">88</span>
+              <span class="dial-tick-val" data-freq="91.9">91.9</span>
+              <span class="dial-tick-val" data-freq="94.3">94.3</span>
+              <span class="dial-tick-val" data-freq="98.7">98.7</span>
+              <span class="dial-tick-val" data-freq="102.5">102.5</span>
+              <span class="dial-tick-val" data-freq="104.7">104.7</span>
+              <span class="dial-tick-val" data-freq="104.7">108</span>
+              <span class="dial-unit">MHz</span>
+            </div>
+            <div class="dial-track-line">
+              <div class="dial-needle" id="tuner-needle" style="left: 10%"></div>
+            </div>
+          </div>
+
+          <!-- Dark Green Playback Display Screen -->
+          <div class="playback-display">
+            
+            <!-- Left Spinning Reel -->
+            <div class="display-reel">
+              <svg class="reel-svg" id="reel-left" viewBox="0 0 100 100">
+                <circle cx="50" cy="50" r="46" fill="#140f0c" stroke="#4a2e1b" stroke-width="2.5"></circle>
+                <circle cx="50" cy="50" r="43" fill="#29160c" opacity="0.6"></circle>
+                <circle cx="50" cy="50" r="26" fill="#fdfbf7" stroke="#3a2517" stroke-width="2.5"></circle>
+                <circle cx="50" cy="33" r="4.5" fill="#120a06"></circle>
+                <circle cx="35" cy="59" r="4.5" fill="#120a06"></circle>
+                <circle cx="65" cy="59" r="4.5" fill="#120a06"></circle>
+                <rect x="47.5" y="27" width="5" height="46" rx="1.5" fill="#2e1b10"></rect>
+                <rect x="47.5" y="27" width="5" height="46" rx="1.5" fill="#2e1b10" transform="rotate(60 50 50)"></rect>
+                <rect x="47.5" y="27" width="5" height="46" rx="1.5" fill="#2e1b10" transform="rotate(120 50 50)"></rect>
+                <circle cx="50" cy="28.5" r="3.2" fill="#ff3b30" stroke="#b31208" stroke-width="0.8"></circle>
+                <circle cx="50" cy="50" r="10" fill="#0d0805" stroke="#f59e0b" stroke-width="2"></circle>
+              </svg>
+            </div>
+
+            <!-- Song Info + Progress details -->
+            <div class="display-center-info">
+              <div class="lcd-glow"></div>
+              <div class="lcd-scanlines"></div>
+              
+              <div class="lcd-content" id="lcd-content">
+                <div class="lcd-line lcd-title font-oriya">SYSTEM OFF</div>
+                <div class="lcd-line lcd-artist">Press POWER to play</div>
+              </div>
+              
+              <!-- Progress Scrubber Inside Display -->
+              <div class="lcd-progress-row">
+                <input type="range" min="0" max="100" value="0" class="lcd-progress-slider" id="progress-slider" disabled />
+              </div>
+            </div>
+
+            <!-- Right Spinning Reel -->
+            <div class="display-reel">
+              <svg class="reel-svg" id="reel-right" viewBox="0 0 100 100">
+                <circle cx="50" cy="50" r="32" fill="#1a0e08" stroke="#4a2e1b" stroke-width="1.5"></circle>
+                <circle cx="50" cy="50" r="29" fill="#29160c" opacity="0.6"></circle>
+                <circle cx="50" cy="50" r="26" fill="#fdfbf7" stroke="#3a2517" stroke-width="2.5"></circle>
+                <circle cx="50" cy="33" r="4.5" fill="#120a06"></circle>
+                <circle cx="35" cy="59" r="4.5" fill="#120a06"></circle>
+                <circle cx="65" cy="59" r="4.5" fill="#120a06"></circle>
+                <rect x="47.5" y="27" width="5" height="46" rx="1.5" fill="#2e1b10"></rect>
+                <rect x="47.5" y="27" width="5" height="46" rx="1.5" fill="#2e1b10" transform="rotate(60 50 50)"></rect>
+                <rect x="47.5" y="27" width="5" height="46" rx="1.5" fill="#2e1b10" transform="rotate(120 50 50)"></rect>
+                <circle cx="50" cy="28.5" r="3.2" fill="#ff3b30" stroke="#b31208" stroke-width="0.8"></circle>
+                <circle cx="50" cy="50" r="10" fill="#0d0805" stroke="#f59e0b" stroke-width="2"></circle>
+              </svg>
+            </div>
+
+          </div>
+
+          <!-- physical Control Buttons Row (6 Buttons) -->
+          <div class="player-buttons">
+            <button class="mech-btn btn--eject" id="btn-eject" title="Eject (Open Playlist Drawer)">
+              <span class="btn-icon">⏏</span>
+              <span class="btn-text">EJECT</span>
+            </button>
+            <button class="mech-btn btn--rew" id="btn-rew" title="Hold to Rewind">
+              <span class="btn-icon">⏪</span>
+              <span class="btn-text">REW</span>
+            </button>
+            <button class="mech-btn btn--play" id="btn-play" title="Play / Pause">
+              <span class="btn-icon">▶</span>
+              <span class="btn-text">PLAY</span>
+            </button>
+            <button class="mech-btn btn--ff" id="btn-ff" title="Hold to Fast Forward">
+              <span class="btn-icon">⏩</span>
+              <span class="btn-text">FF</span>
+            </button>
+            <button class="mech-btn btn--repeat" id="btn-repeat" title="Repeat mode Toggle">
+              <span class="btn-icon">⟳</span>
+              <span class="btn-text" id="repeat-label">RPT: OFF</span>
+            </button>
+            <button class="mech-btn btn--mute" id="btn-mute" title="Mute/Unmute Volume">
+              <span class="btn-icon">🔊</span>
+              <span class="btn-text">MUTE</span>
+            </button>
+          </div>
+
+          <!-- Volume Slider at the bottom of the card -->
+          <div class="volume-slider-row">
+            <div class="vol-label-group">
+              <div class="vol-dial-icon">
+                <div class="vol-dial-needle" id="vol-dial-needle"></div>
+              </div>
+              <span class="vol-label">VOL CONTROL</span>
+            </div>
+            <div class="vol-slider-container">
+              <input type="range" min="0" max="100" value="75" class="vol-slider-input" id="volume-slider" />
+              <span class="vol-percentage" id="vol-percentage">75%</span>
+            </div>
+          </div>
+
+          <!-- Wood-grained cassette tray/playlist drawer slides down from under the player -->
+          <div class="cassette-drawer-container" id="cassette-drawer-container">
+            <div class="drawer-face">
+              <span class="drawer-handle"></span>
+              <span class="drawer-title">CASSETTE COLLECTION / ଭଜନ ମାଳା</span>
+            </div>
+            <div class="drawer-contents">
+              <div class="cassette-category-selector" id="cassette-categories"></div>
+              <ul class="cassette-list" id="cassette-list"></ul>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </main>
+
+
+
+    <!-- Full Vintage Cassette Logbook Playlist Library Modal -->
+    <div class="modal-overlay playlist-modal-overlay" id="playlist-modal" hidden>
+      <div class="logbook-modal">
+        <!-- Logbook Header -->
+        <header class="logbook-header">
+          <div class="logbook-title-group">
+            <h2 class="logbook-title font-oriya">☉ ସକାଳର ଭଜନ ତାଲିକା</h2>
+            <p class="logbook-subtitle">SUNDAY MORNING CASSETTE LOGBOOK • 1997</p>
+          </div>
+          <button class="logbook-close-btn" id="btn-playlist-close" title="Close Playlist Logbook">[ X CLOSE ]</button>
+        </header>
+
+        <!-- Search & Filter Controls Section -->
+        <div class="logbook-controls">
+          <div class="logbook-controls-top">
+            <div class="logbook-search-box">
+              <span class="search-icon">🔍</span>
+              <input type="text" id="logbook-search-input" class="logbook-search-input" placeholder="Search song, artist, category..." autocomplete="off" />
+              <button class="search-clear-btn" id="logbook-search-clear" hidden>&times;</button>
+            </div>
+            <button class="make-tape-btn" id="btn-make-tape" title="Make Your Own Mixtape">
+              <span class="tape-icon">⊕</span> + MAKE YOUR OWN TAPE
+            </button>
+          </div>
+
+          <div class="logbook-category-pills" id="logbook-category-pills">
+            <!-- Dynamically populated category pills -->
+          </div>
+        </div>
+
+        <!-- Scrollable Song List Container -->
+        <div class="logbook-song-list-container">
+          <ul class="logbook-song-list" id="logbook-song-list">
+            <!-- Dynamically populated 75 songs -->
+          </ul>
+        </div>
+
+        <!-- Logbook Footer -->
+        <footer class="logbook-footer">
+          <span class="total-tracks-count" id="logbook-total-tracks">TOTAL: 75 TRACKS</span>
+          <span class="logbook-tagline">RABIBARA RADIO • LORD JAGANNATH COLLECTION</span>
+        </footer>
+      </div>
+    </div>
+
+    <!-- Make Your Own Track / Mixtape Builder Modal -->
+    <div class="modal-overlay playlist-modal-overlay" id="mixtape-modal" hidden>
+      <div class="logbook-modal mixtape-card">
+        <header class="logbook-header">
+          <div class="logbook-title-group">
+            <div class="mixtape-header-row">
+              <div class="mixtape-icon-circle">
+                <span>✨</span>
+              </div>
+              <div>
+                <h2 class="logbook-title font-serif" style="font-size: 1.3rem;">MAKE YOUR OWN TRACK</h2>
+                <p class="logbook-subtitle font-oriya">ରବିବାର କଷ୍ଟମ୍ ଟ୍ରାକ୍ • MIXTAPE BUILDER</p>
+              </div>
+            </div>
+          </div>
+          <button class="logbook-close-btn" id="btn-mixtape-close">[ X CLOSE ]</button>
+        </header>
+
+        <div class="mixtape-body">
+          <div class="lock-icon-badge">🔒</div>
+          <h3 class="unlock-title font-serif">Feature Unlocks at 50,000+ Visits!</h3>
+          <p class="unlock-desc">
+            Custom track creation (adding your own favorite Odia & 90s songs to your personal cassette deck) will be unlocked soon as soon as Rabibara Radio hits <strong>50,000+ website visits!</strong>
+          </p>
+
+          <div class="goal-progress-box">
+            <div class="goal-label-row font-retro">
+              <span>🗲 COMMUNITY GOAL</span>
+              <span class="goal-nums">18,450 / 50,000 VISITS</span>
+            </div>
+            <div class="goal-progress-bar">
+              <div class="goal-progress-fill" style="width: 37%;"></div>
+            </div>
+            <p class="goal-subtext">Share Rabibara Radio with friends to help unlock custom tapes faster!</p>
+          </div>
+        </div>
+
+        <footer class="logbook-footer">
+          <span>RABIBARA RADIO • 1997</span>
+          <span class="dev-tag">Dev: DRK_KANHA_CREATION</span>
+        </footer>
+      </div>
+    </div>
+
+    <!-- Simple retro modal for About details -->
+    <div class="modal-overlay" id="about-modal" hidden>
+      <div class="retro-modal">
+        <h3 class="modal-title font-oriya">ସକାଳର ଧୂପ · Sakala Ra Dhupa</h3>
+        <div class="modal-body">
+          <p>This experience recreates a peaceful Sunday morning in a traditional family home in Odisha during the 1990s. The puja is finished, warm sunlight fills the room, incense is burning, and classic Lord Jagannath songs are playing on the cassette system.</p>
+          <p class="font-bold">Interactions:</p>
+          <ul>
+            <li><strong>POWER Switch</strong>: Turn the system on/off.</li>
+            <li><strong>TUNING Dial / Frequencies</strong>: Click station frequencies (88 - 108 MHz) or tune to switch stations. Tuning triggers static hiss.</li>
+            <li><strong>EJECT / PLAYLIST Button</strong>: Opens the full vintage cassette logbook playlist library.</li>
+            <li><strong>Cassette Reels</strong>: Spin dynamically inside the screen area during playback.</li>
+            <li><strong>VOLUME Control</strong>: Slide the slider at the bottom. The dial pointer rotates accordingly.</li>
+            <li><strong>Morning ASMR</strong>: Toggle the background ceiling fan, morning birds, and chimes.</li>
+          </ul>
+          <p class="text-xs text-sepia mt-4">Made with Web Audio API for synthesized offline acoustics. Add your own songs to <code>songs/jagannath/</code>.</p>
+        </div>
+        <button class="retro-modal-close" id="btn-modal-close">Close</button>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Floating Bottom-Right Developer Credit Widget -->
+  <div class="dev-credit-widget" id="dev-credit-widget">
+    <div class="dev-credit-popup" id="dev-credit-popup" aria-hidden="true">
+      <a href="https://www.instagram.com/drk_kanha_creation_?igsh=MWZtcWE2bnJpYTM0NA==" target="_blank" rel="noopener noreferrer" class="dev-popup-link">
+        <svg class="dev-link-icon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+          <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+          <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+        </svg>
+        <span>Instagram</span>
+        <span class="ext-arrow">↗</span>
+      </a>
+      <a href="https://github.com/drkkanhacreation" target="_blank" rel="noopener noreferrer" class="dev-popup-link">
+        <svg class="dev-link-icon" viewBox="0 0 24 24" width="15" height="15" fill="currentColor">
+          <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+        </svg>
+        <span>GitHub</span>
+        <span class="ext-arrow">↗</span>
+      </a>
+    </div>
+    <button class="dev-credit-btn" id="dev-credit-btn" aria-expanded="false" title="Developer Credits">
+      <span>Dev: DRK_KANHA_CREATION</span>
+      <span class="dev-arrow-icon">▲</span>
+    </button>
+  </div>
+
+  <audio id="audio-track" preload="metadata"></audio>
+  <audio id="audio-rain" src="ambience/rain.mp3" preload="none" loop></audio>
+  <div id="yt-rain-player" style="position:fixed; top:-9999px; left:-9999px; width:200px; height:200px; opacity:0.001; pointer-events:none;"></div>
+  <div id="yt-asmr-player" style="position:fixed; top:-9999px; left:-9999px; width:200px; height:200px; opacity:0.001; pointer-events:none;"></div>
+  <script src="js/data.js?v=1.0.3"></script>
+  <script src="js/player.js?v=1.0.3"></script>
+  <script src="https://www.youtube.com/iframe_api"></script>
+</body>
+</html>

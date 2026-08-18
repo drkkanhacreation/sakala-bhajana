@@ -1,0 +1,24 @@
+{
+  "name": "sakala-bhajana",
+  "version": "1.0.0",
+  "description": "ସକାଳର ଧୂପ (Sakala Ra Dhupa) - Nostalgic 1990s Sunday Morning Odia Devotional Web Experience & Vintage Radio Cassette Player",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx serve .",
+    "start": "npx serve .",
+    "build": "echo Static web application built successfully"
+  },
+  "keywords": [
+    "jagannath",
+    "odia",
+    "bhajan",
+    "retro-radio",
+    "vintage-player",
+    "music-player",
+    "web-audio",
+    "bhikari-bal",
+    "sakala-ra-dhupa"
+  ],
+  "author": "DRK_KANHA_CREATION",
+  "license": "MIT"
+}
